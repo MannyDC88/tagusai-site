@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tagus AI | AI assistants in English and Spanish</title>
+<meta name="description" content="Tagus AI builds bilingual chatbots and AI tools for local businesses in South Florida. Based in Weston, FL.">
+<meta property="og:title" content="Tagus AI">
+<meta property="og:description" content="AI that answers your customers, in their language. Bilingual chatbots and AI tools for local businesses.">
+<meta property="og:url" content="https://tagusai.com">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#FFFFFF;--acc:#FFD60A;--mute:#4D4D4D;--mute2:#5C5C5C;--line:#E6E6E6;--soft:#A8A8A8;--soft2:#D9D9D9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.brand{font-family:'Space Grotesk',sans-serif}
+a{color:var(--ink)}a:hover{color:var(--mute2)}
+input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px solid var(--ink);box-shadow:0 0 0 6px var(--acc);outline-offset:2px}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(24px,env(safe-area-inset-left));padding-right:max(24px,env(safe-area-inset-right))}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:10px;font-weight:600;text-decoration:none;transition:transform .2s ease,filter .2s ease}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.btn-acc{background:var(--acc);color:var(--ink)}.btn-acc:hover{color:var(--ink)}
+.btn-ghost{border:1.5px solid var(--paper);color:var(--paper)}.btn-ghost:hover{color:var(--paper)}
+h2{margin:0 0 8px;font-weight:700;font-size:clamp(30px,4vw,40px);letter-spacing:-.02em;line-height:1.1}
+.lede{margin:0 0 32px;font-size:17px;color:var(--mute);max-width:640px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 14px 30px rgba(0,0,0,.16)}
+@keyframes flow{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes b1{0%,4%{opacity:0;transform:translateY(10px)}8%,92%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes b2{0%,22%{opacity:0;transform:translateY(10px)}26%,92%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes b3{0%,44%{opacity:0;transform:translateY(10px)}48%,92%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes b4{0%,62%{opacity:0;transform:translateY(10px)}66%,92%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes ty1{0%,9%,23%,100%{opacity:0}11%,21%{opacity:1}}
+@keyframes ty2{0%,49%,63%,100%{opacity:0}51%,61%{opacity:1}}
+@keyframes dot{0%,80%,100%{transform:translateY(0);opacity:.4}40%{transform:translateY(-4px);opacity:1}}
+.rise{animation:rise .8s ease-out both}.rise2{animation:rise .8s .15s ease-out both}.rise3{animation:rise .8s .3s ease-out both}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--ink);color:var(--paper);border-top:4px solid var(--acc);border-image:linear-gradient(90deg,#FFB800,#FFF07A,#FFD60A,#FFF07A,#FFB800) 1}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;padding-top:18px;padding-bottom:18px}
+nav .home{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--paper);margin-right:auto}
+nav .home span{font-weight:700;font-size:22px;letter-spacing:-.01em}
+nav .lnk{color:var(--paper);text-decoration:none;font-weight:500}nav .lnk:hover{color:var(--acc)}
+.lang{display:flex;border:1px solid #3D3D3D;border-radius:999px;overflow:hidden}
+.lang button{background:transparent;color:var(--paper);border:0;padding:0 14px;min-height:40px;font:700 14px Inter,sans-serif;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--paper);color:var(--ink)}
+.hero{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-end;padding-top:64px}
+.hero-text{flex:1 1 520px;padding-bottom:64px}
+.kicker{margin:0 0 16px;color:var(--soft);font-weight:600}
+h1{margin:0;font-weight:700;font-size:clamp(40px,5.6vw,72px);line-height:1.02;letter-spacing:-.025em;text-wrap:balance}
+.hero .sub{margin:24px 0 0;font-size:19px;line-height:1.55;color:var(--soft2);max-width:560px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.chatwrap{flex:1 1 400px;align-self:stretch;display:flex;align-items:flex-end}
+.chat{width:100%;background:var(--paper);color:var(--ink);border-radius:18px 18px 0 0;padding:22px 22px 26px;box-shadow:0 -12px 40px rgba(0,0,0,.25);border:1.5px solid var(--acc);border-bottom:0}
+.chat-top{display:flex;align-items:center;gap:10px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.chat-top i{width:10px;height:10px;border-radius:50%;background:#2F9E6A}
+.chat-top small{margin-left:auto;font-size:13px;color:var(--mute2)}
+.msgs{position:relative;display:flex;flex-direction:column;gap:12px;padding-top:16px;font-size:15px;line-height:1.45;min-height:268px}
+.me,.bot{padding:10px 14px;max-width:86%}
+.me{align-self:flex-end;background:var(--ink);color:var(--paper);border-radius:14px 14px 4px 14px}
+.bot{align-self:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px 14px 14px 4px}
+.b1{animation:b1 12s ease-out infinite}.b2{animation:b2 12s ease-out infinite}.b3{animation:b3 12s ease-out infinite}.b4{animation:b4 12s ease-out infinite}
+.typing{position:absolute;left:0;opacity:0;background:#fff;padding:10px 14px;border-radius:14px;border:1px solid var(--line)}
+.ty1{top:69px;animation:ty1 12s linear infinite}.ty2{top:197px;animation:ty2 12s linear infinite}
+.typing i{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:var(--mute2);animation:dot 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+.river{overflow:hidden;height:70px}.river div{display:flex;width:200%;animation:flow 14s linear infinite}.river svg{display:block;width:50%;height:70px}
+@media (max-width:600px){.hero{padding-top:40px}.hero-text{padding-bottom:16px}nav .lnk{display:none}}
+</style>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="home" href="#top" aria-label="Tagus AI home">
+        <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="#FFFFFF" stroke="#FFD60A" stroke-width="2"/><path d="M7 14c4-3 7-3 11 0s7 3 11 0" stroke="#0A0A0A" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M7 20c4-3 7-3 11 0s7 3 11 0" stroke="#FFD60A" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M7 26c4-3 7-3 11 0s7 3 11 0" stroke="#0A0A0A" stroke-width="2.6" fill="none" stroke-linecap="round" opacity=".55"/></svg>
+        <span class="brand">Tagus AI</span>
+      </a>
+      <a class="lnk" href="#work" data-k="navWork">Work</a>
+      <a class="lnk" href="#services" data-k="navSvc">Services</a>
+      <a class="lnk" href="#about" data-k="navAbout">About</a>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+      <a class="btn btn-acc" href="#contact" data-k="navCta">Start a project</a>
+    </nav>
+
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <p class="kicker rise" data-k="kicker">AI assistants for local businesses · English &amp; Spanish</p>
+        <h1 class="rise2" data-k="h1">AI that answers your customers, in their language.</h1>
+        <p class="sub rise3" data-k="lede">Tagus AI builds chatbots and AI tools that handle real questions, take orders, and point people to the right next step, so small teams can serve more customers without adding staff.</p>
+        <div class="ctas rise3">
+          <a class="btn btn-acc" href="#contact" data-k="cta1">Book a free demo</a>
+          <a class="btn btn-ghost" href="#work" data-k="cta2">See the work</a>
+        </div>
+      </div>
+      <div class="chatwrap">
+        <div class="chat" role="img" aria-label="Example conversation: a guest asks a restaurant assistant in Spanish for vegetarian dishes, orders tostones, and the order goes to the server.">
+          <div class="chat-top" aria-hidden="true"><i></i><b class="brand">Restaurant assistant</b><small data-k="demoTag">Example chat</small></div>
+          <div class="msgs" aria-hidden="true">
+            <div class="me b1">¿Qué platos son vegetarianos y no picantes?</div>
+            <div class="bot b2">Tenemos <b>tostones con mojo</b>, <b>ensalada de mango y aguacate</b> y <b>maduros</b>. ¿Le agrego alguno a su orden?</div>
+            <div class="me b3">Sí, los tostones.</div>
+            <div class="bot b4">Listo. Su mesero ya recibió la orden.</div>
+            <div class="typing ty1"><i></i><i></i><i></i></div>
+            <div class="typing ty2"><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div class="river" aria-hidden="true"><div>
+    <svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0 30 C180 0 540 0 720 30 C900 60 1260 60 1440 30 V70 H0Z" fill="#FFFFFF"/><path d="M0 44 C180 14 540 14 720 44 C900 74 1260 74 1440 44" stroke="#FFD60A" stroke-width="3" fill="none"/></svg>
+    <svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0 30 C180 0 540 0 720 30 C900 60 1260 60 1440 30 V70 H0Z" fill="#FFFFFF"/><path d="M0 44 C180 14 540 14 720 44 C900 74 1260 74 1440 44" stroke="#FFD60A" stroke-width="3" fill="none"/></svg>
+  </div></div>
+</header>
+
+<main>
+<style>
+.svc{padding-top:72px;padding-bottom:24px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.svc .card{padding:26px}
+.num{width:48px;height:48px;border-radius:12px;background:var(--ink);color:var(--acc);box-shadow:inset 0 0 0 1.5px var(--acc);display:grid;place-items:center;font:700 20px 'Space Grotesk',sans-serif}
+.svc h3{margin:18px 0 8px;font-size:22px}
+.svc p{margin:0;color:var(--mute);line-height:1.55}
+</style>
+<section class="wrap svc" id="services">
+  <h2 data-k="svcTitle">What Tagus AI builds</h2>
+  <p class="lede" data-k="svcLede">Practical AI, built around how your business already works.</p>
+  <div class="grid3">
+    <div class="card"><div class="num">01</div><h3 data-k="s1t">Customer service chatbots</h3><p data-k="s1b">Answer common questions, hours, and services around the clock, and hand tricky cases to a person.</p></div>
+    <div class="card"><div class="num">02</div><h3 data-k="s2t">Bilingual assistants</h3><p data-k="s2b">English and Spanish in the same conversation, built for South Florida customers.</p></div>
+    <div class="card"><div class="num">03</div><h3 data-k="s3t">AI tools and prototypes</h3><p data-k="s3b">From table menus that send orders to the server’s phone to AI photo screening.</p></div>
+  </div>
+</section>
+
+<style>
+.work{padding-top:56px;padding-bottom:56px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:20px}
+.proj{overflow:hidden;display:flex;flex-direction:column;border-radius:18px}
+.band{background:var(--ink);color:#fff;padding:26px 24px;min-height:120px;display:flex;flex-direction:column;justify-content:space-between;gap:12px;border-bottom:3px solid var(--acc)}
+.band.alt{background:#1C1C1C}
+.band b{font:700 30px 'Space Grotesk',sans-serif;letter-spacing:-.02em}
+.band span{align-self:flex-start;font-size:13px;font-weight:600;background:rgba(255,255,255,.18);padding:5px 10px;border-radius:999px}
+.proj .body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.proj .body p{margin:0;line-height:1.55}
+.proj .body p:first-child{flex:1}
+.stack{font-size:14px;color:var(--mute2)}
+.proj a{font-weight:600}
+</style>
+<section class="wrap work" id="work">
+  <h2 data-k="workTitle">Recent work</h2>
+  <p class="lede" data-k="workLede">Live projects and working prototypes.</p>
+  <div class="grid2">
+    <article class="card proj">
+      <div class="band"><b>Parent Path</b><span data-k="p1tag">AI for Good</span></div>
+      <div class="body"><p data-k="p1b">A free, bilingual tool that helps Broward County parents find early intervention, verified therapy providers, and school evaluations.</p><p class="stack">IBM Granite · React · Supabase · Vercel</p><a href="https://parent-path.vercel.app" data-k="visit">Visit site →</a></div>
+    </article>
+    <article class="card proj">
+      <div class="band alt"><b>CoolBot</b><span data-k="p2tag">Client</span></div>
+      <div class="body"><p data-k="p2b">Customer service chatbot for Apogee HVAC Solutions that answers service and equipment questions.</p><p class="stack">Claude API · Flask · Railway</p></div>
+    </article>
+    <article class="card proj">
+      <div class="band"><b>Caribbean Grill</b><span data-k="proto">Prototype</span></div>
+      <div class="body"><p data-k="p3b">Interactive table menu: guests order from the table and the server gets the order on their phone instantly.</p><p class="stack">Supabase Realtime · Vercel · projector-ready</p><a href="https://caribbean-grill.vercel.app" data-k="demo">Try the demo →</a></div>
+    </article>
+    <article class="card proj">
+      <div class="band alt"><b>Site Scan</b><span data-k="proto">Prototype</span></div>
+      <div class="body"><p data-k="p4b">Screens property photos with AI vision and pins possible code violations with structured notes.</p><p class="stack">Claude vision · React</p></div>
+    </article>
+  </div>
+</section>
+
+<style>
+.about{background:var(--ink);color:var(--paper);border-top:3px solid var(--acc);border-bottom:3px solid var(--acc)}
+.about .wrap{display:flex;flex-wrap:wrap;gap:48px;padding-top:72px;padding-bottom:72px}
+.about .col{flex:1 1 360px}
+.about h2{margin-bottom:20px}
+.about p{margin:0 0 16px;font-size:17px;line-height:1.65;color:var(--soft2)}
+.path{list-style:none;margin:0;padding:0}
+.path li{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid #2A2A2A}
+.path li::before{content:"";flex:none;width:12px;height:12px;margin-top:7px;border-radius:50%;background:var(--soft)}
+.path li:last-child::before{background:var(--acc)}
+.path b{font:700 18px 'Space Grotesk',sans-serif;display:block}
+.path span{color:var(--soft);font-size:15px}
+</style>
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="col">
+      <h2 data-k="aboutTitle">Built by someone who has worked the field</h2>
+      <p data-k="about1">Tagus AI is run by Manny Del Castillo in Weston, Florida. Before building AI, Manny worked on aircraft, at airline counters, in mortgage lending and appraisal, and in HVAC, and today he works in code enforcement for the City of Weston.</p>
+      <p data-k="about2">That background shapes the work: tools that are simple for customers, safe with facts, and honest about what they do not know. The name comes from the Tagus River, which runs through Toledo, Spain, where the family line begins.</p>
+    </div>
+    <ol class="path col">
+      <li><div><b data-k="j1t">Aviation</b><span data-k="j1b">Aircraft mechanic assistant and airline agent</span></div></li>
+      <li><div><b data-k="j2t">Mortgage &amp; appraisal</b><span data-k="j2b">Lending and property valuation</span></div></li>
+      <li><div><b>HVAC</b><span data-k="j3b">Mechanical drawings and equipment sizing</span></div></li>
+      <li><div><b data-k="j4t">Code enforcement</b><span data-k="j4b">City of Weston, since 2024</span></div></li>
+      <li><div><b>Tagus AI</b><span data-k="j5b">AI assistants for real businesses</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.contact{display:flex;flex-wrap:wrap;gap:48px;padding-top:72px;padding-bottom:72px}
+.contact .col{flex:1 1 340px}
+.contact .info p{margin:0 0 14px}
+form{flex:1 1 420px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:10px}
+label{font-weight:600;font-size:15px;margin-top:4px}
+input,textarea{font:16px Inter,sans-serif;border:1px solid #CCCCCC;border-radius:10px;padding:12px 14px;color:var(--ink);background:#fff}
+input{min-height:48px}textarea{resize:vertical;min-height:120px}
+form button{margin-top:10px;min-height:52px;border:0;border-radius:12px;background:var(--ink);color:var(--paper);font:600 17px Inter,sans-serif;cursor:pointer}
+form button:disabled{opacity:.6;cursor:wait}
+.status{min-height:1.5em;margin:4px 0 0;font-weight:600}
+.status.ok{color:#1E7A4D}.status.bad{color:#B3261E}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+</style>
+<section class="wrap contact" id="contact">
+  <div class="col info">
+    <h2 data-k="contactTitle">Let’s talk about your business</h2>
+    <p class="lede" data-k="contactLede">Tell us what your customers ask most, and we will show you what an assistant could handle.</p>
+    <p><b>Email</b><br><a href="mailto:mannydelcastillo00@gmail.com">mannydelcastillo00@gmail.com</a></p>
+    <p><b>LinkedIn</b><br><a href="https://www.linkedin.com/in/manuel-del-castillo-5380a5215">Manuel Del Castillo</a></p>
+    <p><b>GitHub</b><br><a href="https://github.com/MannyDC88">MannyDC88</a></p>
+  </div>
+  <form id="cform" novalidate>
+    <label for="cf-name" data-k="fName">Name</label>
+    <input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="100">
+    <label for="cf-email">Email</label>
+    <input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="150">
+    <label for="cf-msg" data-k="fMsg">What should the assistant help with?</label>
+    <textarea id="cf-msg" name="message" required maxlength="2000"></textarea>
+    <div class="hp" aria-hidden="true"><label for="cf-web">Website</label><input id="cf-web" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+    <button type="submit" id="cf-send" data-k="fSend">Send message</button>
+    <p class="status" id="cf-status" role="status" aria-live="polite"></p>
+  </form>
+</section>
+</main>
+
+<style>
+footer{border-top:3px solid var(--acc)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;padding-top:24px;padding-bottom:24px;font-size:14px;color:var(--mute2)}
+footer .wrap span:last-child{margin-left:auto}
+</style>
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Tagus AI</span>
+    <span>Weston, Florida</span>
+    <span data-k="foot">Se habla español</span>
+  </div>
+</footer>
+
+<script>
+{
+  /* Contact form: paste a Formspree endpoint here (https://formspree.io/f/xxxx) to receive messages by email.
+     Until then, the form opens the visitor's email app with the message filled in. */
+  const FORM_ENDPOINT = "";
+  const EMAIL = "mannydelcastillo00@gmail.com";
+
+  const T = {
+    es: { navWork:"Proyectos", navSvc:"Servicios", navAbout:"Nosotros", navCta:"Empezar un proyecto",
+      kicker:"Asistentes de IA para negocios locales · Inglés y español",
+      h1:"IA que atiende a sus clientes, en su idioma.",
+      lede:"Tagus AI crea chatbots y herramientas de IA que responden preguntas reales, toman órdenes y guían a cada cliente al siguiente paso, para que equipos pequeños atiendan a más personas sin contratar más personal.",
+      cta1:"Pida una demostración gratis", cta2:"Ver proyectos", demoTag:"Chat de ejemplo",
+      svcTitle:"Lo que crea Tagus AI", svcLede:"IA práctica, diseñada según cómo ya funciona su negocio.",
+      s1t:"Chatbots de atención al cliente", s1b:"Responden preguntas frecuentes, horarios y servicios las 24 horas, y pasan los casos difíciles a una persona.",
+      s2t:"Asistentes bilingües", s2b:"Inglés y español en la misma conversación, para atender a todo el sur de la Florida.",
+      s3t:"Herramientas y prototipos de IA", s3b:"Desde menús de mesa que envían órdenes al mesero hasta revisión de fotos con IA.",
+      workTitle:"Proyectos recientes", workLede:"Proyectos en vivo y prototipos funcionales.",
+      p1tag:"IA para el bien", p1b:"Herramienta gratuita y bilingüe que ayuda a padres en Broward a encontrar intervención temprana, terapeutas verificados y evaluaciones escolares.",
+      p2tag:"Cliente", p2b:"Chatbot de atención al cliente para Apogee HVAC Solutions que responde preguntas de servicio y equipos.",
+      proto:"Prototipo", p3b:"Menú interactivo para la mesa: los clientes ordenan y el mesero recibe la orden al instante en su teléfono.",
+      p4b:"Revisa fotos de propiedades con visión de IA y marca posibles infracciones de código con notas estructuradas.",
+      visit:"Ver sitio →", demo:"Probar demo →",
+      aboutTitle:"Hecho por alguien que conoce el trabajo de campo",
+      about1:"Tagus AI es dirigido por Manny Del Castillo en Weston, Florida. Antes de crear IA, Manny trabajó en aviación, en mostradores de aerolíneas, en préstamos hipotecarios y avalúos, y en HVAC, y hoy trabaja en cumplimiento de códigos para la Ciudad de Weston.",
+      about2:"Esa experiencia guía el trabajo: herramientas fáciles para el cliente, seguras con los datos y honestas sobre lo que no saben. El nombre viene del río Tajo, que pasa por Toledo, España, donde comienza la historia de la familia.",
+      j1t:"Aviación", j1b:"Asistente de mecánico de aviones y agente de aerolínea", j2t:"Hipotecas y avalúos", j2b:"Préstamos y valuación de propiedades",
+      j3b:"Planos mecánicos y dimensionamiento de equipos", j4t:"Cumplimiento de códigos", j4b:"Ciudad de Weston, desde 2024", j5b:"Asistentes de IA para negocios reales",
+      contactTitle:"Hablemos de su negocio", contactLede:"Cuéntenos qué preguntan más sus clientes y le mostraremos lo que un asistente puede resolver.",
+      fName:"Nombre", fMsg:"¿En qué debe ayudar el asistente?", fSend:"Enviar mensaje", foot:"We speak English",
+      sending:"Enviando…", sent:"¡Gracias! Su mensaje fue enviado. Le responderemos pronto.", failed:"No se pudo enviar. Escríbanos a " + EMAIL + ".",
+      missing:"Por favor complete su nombre, un correo válido y su mensaje.", mailto:"Se abrió su aplicación de correo con el mensaje listo para enviar." }
+  };
+  const en = {};
+  document.querySelectorAll("[data-k]").forEach(el => { en[el.dataset.k] = el.textContent; });
+  Object.assign(en, { sending:"Sending…", sent:"Thanks! Your message was sent. We’ll get back to you soon.", failed:"Couldn’t send. Please email " + EMAIL + ".",
+    missing:"Please add your name, a valid email, and a message.", mailto:"Your email app opened with the message ready to send." });
+  T.en = en;
+  let lang = "en";
+  const tr = k => (T[lang] && T[lang][k]) || T.en[k] || "";
+
+  function setLang(l) {
+    lang = T[l] ? l : "en";
+    document.documentElement.lang = lang;
+    document.querySelectorAll("[data-k]").forEach(el => { const v = tr(el.dataset.k); if (v) el.textContent = v; });
+    document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
+    try { localStorage.setItem("tagus-lang", lang); } catch (e) {}
+  }
+  document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
+  let saved = null; try { saved = localStorage.getItem("tagus-lang"); } catch (e) {}
+  const startLang = saved || ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+  if (startLang !== "en") setLang(startLang);
+
+  document.getElementById("yr").textContent = new Date().getFullYear();
+
+  /* keep the "typing" dots exactly where the next reply appears, at any screen width */
+  const placeDots = () => {
+    const b2 = document.querySelector(".b2"), b4 = document.querySelector(".b4");
+    document.querySelector(".ty1").style.top = b2.offsetTop + "px";
+    document.querySelector(".ty2").style.top = b4.offsetTop + "px";
+  };
+  placeDots(); window.addEventListener("resize", placeDots);
+
+  const form = document.getElementById("cform"), status = document.getElementById("cf-status"), send = document.getElementById("cf-send");
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    status.className = "status"; status.textContent = "";
+    const name = form.name.value.trim(), email = form.email.value.trim(), msg = form.message.value.trim();
+    if (!name || !msg || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { status.className = "status bad"; status.textContent = tr("missing"); return; }
+    if (form._gotcha.value) return; /* bots fill hidden fields */
+    if (!FORM_ENDPOINT) {
+      const body = encodeURIComponent(msg + "\n\n" + name + " (" + email + ")");
+      location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Tagus AI inquiry from " + name) + "&body=" + body;
+      status.className = "status ok"; status.textContent = tr("mailto"); return;
+    }
+    send.disabled = true; send.textContent = tr("sending");
+    try {
+      const r = await fetch(FORM_ENDPOINT, { method: "POST", headers: { "Accept": "application/json" }, body: new FormData(form) });
+      if (!r.ok) throw new Error(r.status);
+      form.reset(); status.className = "status ok"; status.textContent = tr("sent");
+    } catch (err) { status.className = "status bad"; status.textContent = tr("failed"); }
+    send.disabled = false; send.textContent = tr("fSend");
+  });
+}
+</script>
+</body>
+</html>
