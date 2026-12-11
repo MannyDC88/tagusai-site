@@ -73,14 +73,13 @@ button{font:inherit;color:inherit}
 .todo{outline:2px dashed #FF4D4D;outline-offset:4px;border-radius:4px}
 
 /* reveal card */
-.card{position:relative;width:100%;max-width:440px;margin:0 auto;aspect-ratio:3/4;perspective:1400px;border:0;padding:0;background:none;cursor:pointer;display:block;-webkit-tap-highlight-color:transparent}
+.card{position:relative;width:100%;max-width:440px;margin:0 auto;aspect-ratio:3/4;border:0;padding:0;background:none;cursor:pointer;display:block;-webkit-tap-highlight-color:transparent}
 .card.wide{aspect-ratio:16/10;max-width:560px}
 .card.sq{aspect-ratio:1/1;max-width:460px}
 .card.wide .back img{object-position:left top}
-.card .in{position:absolute;inset:0;transition:transform .8s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
-.card.open .in{transform:rotateY(180deg)}
-.face{position:absolute;inset:0;border-radius:22px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden}
-.front{background:var(--ink);color:var(--paper);display:flex;flex-direction:column;justify-content:space-between;padding:28px;border:2px solid var(--acc)}
+.card .in{position:absolute;inset:0;display:block}
+.face{position:absolute;inset:0;border-radius:22px;overflow:hidden;display:block}
+.front{z-index:2;transition:opacity .45s ease,transform .6s cubic-bezier(.2,.8,.2,1);background:var(--ink);color:var(--paper);display:flex;flex-direction:column;justify-content:space-between;padding:28px;border:2px solid var(--acc)}
 .m:not(.y) .front{background:var(--acc);color:var(--ink);border-color:var(--acc)}
 .front .n{position:absolute;right:16px;bottom:6px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(130px,16vw,190px);line-height:1;-webkit-text-fill-color:transparent;-webkit-text-stroke:2px currentColor;opacity:.35;pointer-events:none}
 .front .q{position:relative;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(28px,3.4vw,38px);line-height:1.05;letter-spacing:-.02em;text-align:left}
@@ -88,7 +87,8 @@ button{font:inherit;color:inherit}
 .front .dot{width:44px;height:44px;border-radius:50%;background:currentColor;position:relative;flex:none}
 .front .dot::after{content:"";position:absolute;inset:-8px;border-radius:50%;border:2px solid currentColor;animation:ping 1.8s ease-out infinite}
 @keyframes ping{from{opacity:.9;transform:scale(.8)}to{opacity:0;transform:scale(1.35)}}
-.back{transform:rotateY(180deg);background:#111}
+.back{z-index:1;background:#111}
+.card.open .front{opacity:0;transform:translateY(-14%) rotate(-4deg) scale(.96);pointer-events:none;visibility:hidden;transition:opacity .45s ease,transform .6s cubic-bezier(.2,.8,.2,1),visibility 0s .6s}
 .back img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .35s}
 .back .tag{position:absolute;left:14px;bottom:14px;background:rgba(10,10,10,.82);color:#fff;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px}
 .back .more{position:absolute;right:14px;bottom:14px;background:var(--acc);color:var(--ink);font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px}
@@ -271,7 +271,7 @@ MOMENTS.forEach((m, i) => {
     back = `<div class="face back gradeface"><div class="A" aria-hidden="true">A</div></div>`;
   } else {
     const [src, alt, tag] = s.photos[0];
-    back = `<div class="face back"><img src="${src}" alt="${esc(alt)}" loading="lazy">` +
+    back = `<div class="face back"><img src="${src}" alt="${esc(alt)}">` +
       (tag ? `<span class="tag">${esc(tag)}</span>` : "") +
       (s.photos.length > 1 ? `<span class="more">Tap for more ›</span>` : "") + `</div>`;
   }
