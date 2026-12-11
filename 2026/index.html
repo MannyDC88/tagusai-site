@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Manny's 2026 | Year in Review</title>
+<meta name="description" content="Manny Del Castillo's 2026 year in review: the people, projects and firsts that made the year.">
+<meta property="og:title" content="Manny's 2026 | Year in Review">
+<meta property="og:description" content="The people, projects and firsts that made my year.">
+<meta property="og:image" content="https://www.tagusai.com/2026/img/cover.jpg">
+<meta property="og:url" content="https://www.tagusai.com/2026/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#fff;--acc:#FFD60A;--mute:#A8A8A8;--line:#262626}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--paper);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big,.chip,.brand{font-family:'Space Grotesk',sans-serif}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 max(22px,env(safe-area-inset-left))}
+
+/* progress bar */
+#bar{position:fixed;top:0;left:0;height:4px;width:100%;background:var(--acc);transform-origin:0 50%;transform:scaleX(0);z-index:20}
+
+/* top nav */
+.top{position:absolute;top:0;left:0;right:0;z-index:5}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:72px}
+.brand{font-weight:700;font-size:18px;text-decoration:none;display:flex;gap:10px;align-items:center}
+.brand img{width:30px;height:30px}
+.top a.home{font-size:14px;color:var(--mute);text-decoration:none}
+.top a.home:hover{color:var(--paper)}
+
+/* intro */
+.intro{min-height:100svh;display:flex;align-items:center;position:relative;overflow:hidden}
+.intro .yr{font-family:'Space Grotesk',sans-serif;font-weight:700;color:var(--acc);font-size:clamp(120px,28vw,340px);line-height:.82;letter-spacing:-.05em;margin:0}
+.intro h1{font-size:clamp(34px,5.5vw,64px);line-height:1.04;letter-spacing:-.02em;margin:18px 0 14px}
+.intro p{color:#D0D0D0;font-size:clamp(17px,2vw,20px);max-width:620px;margin:0}
+.cue{margin-top:44px;display:inline-flex;gap:10px;align-items:center;color:var(--mute);font-size:14px;text-decoration:none}
+.cue span{display:inline-block;animation:bob 1.8s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(6px)}}
+.river{position:absolute;left:0;right:0;bottom:0;height:90px;overflow:hidden;pointer-events:none}
+.river .track{width:200%;height:100%;display:flex;animation:flow 14s linear infinite}
+.river svg{width:50%;height:100%}
+@keyframes flow{to{transform:translateX(-50%)}}
+
+/* moments */
+.m{min-height:100svh;display:flex;align-items:center;padding:96px 0}
+.m.y{background:var(--acc);color:var(--ink)}
+.m .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.m.flip-l .grid > .txt{order:2}
+.num{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:15px;letter-spacing:.14em;text-transform:uppercase;opacity:.7}
+.chip{display:inline-block;margin:14px 0 0;padding:6px 14px;border-radius:999px;border:1.5px solid currentColor;font-weight:500;font-size:14px}
+.m h2{font-size:clamp(34px,5vw,60px);line-height:1.03;letter-spacing:-.025em;margin:18px 0 16px}
+.m .cap{font-size:clamp(17px,1.8vw,20px);margin:0;max-width:520px}
+.stat{margin-top:28px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.stat .big{font-weight:700;font-size:clamp(56px,8vw,96px);line-height:.9;letter-spacing:-.04em}
+.m:not(.y) .stat .big{color:var(--acc)}
+.stat small{font-size:15px;opacity:.8;max-width:220px}
+.links{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+.links a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:10px;font-weight:600;text-decoration:none;border:1.5px solid currentColor;transition:transform .2s}
+.links a:hover{transform:translateY(-2px)}
+.links a.solid{background:var(--acc);color:var(--ink);border-color:var(--acc)}
+.m.y .links a.solid{background:var(--ink);color:var(--acc);border-color:var(--ink)}
+
+/* placeholders Manny still has to write */
+.todo{outline:2px dashed #FF4D4D;outline-offset:4px;border-radius:4px}
+
+/* reveal card */
+.card{position:relative;width:100%;max-width:440px;margin:0 auto;aspect-ratio:3/4;perspective:1400px;border:0;padding:0;background:none;cursor:pointer;display:block;-webkit-tap-highlight-color:transparent}
+.card.wide{aspect-ratio:16/10;max-width:560px}
+.card.sq{aspect-ratio:1/1;max-width:460px}
+.card.wide .back img{object-position:left top}
+.card .in{position:absolute;inset:0;transition:transform .8s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
+.card.open .in{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border-radius:22px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.front{background:var(--ink);color:var(--paper);display:flex;flex-direction:column;justify-content:space-between;padding:28px;border:2px solid var(--acc)}
+.m:not(.y) .front{background:var(--acc);color:var(--ink);border-color:var(--acc)}
+.front .n{position:absolute;right:16px;bottom:6px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(130px,16vw,190px);line-height:1;-webkit-text-fill-color:transparent;-webkit-text-stroke:2px currentColor;opacity:.35;pointer-events:none}
+.front .q{position:relative;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(28px,3.4vw,38px);line-height:1.05;letter-spacing:-.02em;text-align:left}
+.front .tap{position:relative;display:flex;align-items:center;gap:12px;font-weight:600;font-size:15px}
+.front .dot{width:44px;height:44px;border-radius:50%;background:currentColor;position:relative;flex:none}
+.front .dot::after{content:"";position:absolute;inset:-8px;border-radius:50%;border:2px solid currentColor;animation:ping 1.8s ease-out infinite}
+@keyframes ping{from{opacity:.9;transform:scale(.8)}to{opacity:0;transform:scale(1.35)}}
+.back{transform:rotateY(180deg);background:#111}
+.back img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .35s}
+.back .tag{position:absolute;left:14px;bottom:14px;background:rgba(10,10,10,.82);color:#fff;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px}
+.back .more{position:absolute;right:14px;bottom:14px;background:var(--acc);color:var(--ink);font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px}
+.gradebadge{position:absolute;right:16px;bottom:16px;width:96px;height:96px;border-radius:50%;background:var(--acc);color:var(--ink);display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:62px;line-height:1;box-shadow:0 10px 24px rgba(0,0,0,.4)}
+.gradeface{display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--ink);color:var(--acc);text-align:center}
+.gradeface .A{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:min(46vw,260px);line-height:.8}
+.gradeface p{color:#fff;margin:18px 0 0;font-weight:600}
+
+/* closing */
+.end{min-height:100svh;display:flex;align-items:center;padding:96px 0}
+.end .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.end .photo{border-radius:22px;overflow:hidden;aspect-ratio:3/4;max-width:420px;border:2px solid var(--acc)}
+.end .photo img{width:100%;height:100%;object-fit:cover;display:block}
+.end h2{font-size:clamp(40px,6vw,76px);line-height:1;letter-spacing:-.03em;margin:0 0 18px}
+.end h2 em{font-style:normal;color:var(--acc)}
+.end p{color:#D0D0D0;font-size:clamp(17px,1.8vw,20px);margin:0;max-width:540px}
+footer{border-top:1px solid var(--line);padding:26px 0 calc(26px + env(safe-area-inset-bottom));color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:var(--mute)}footer a:hover{color:#fff}
+
+/* scroll-in */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.rv.on{opacity:1;transform:none}
+
+@media (max-width:820px){
+  .m,.end{padding:84px 0 64px;min-height:auto}
+  .m .grid,.end .grid{grid-template-columns:1fr;gap:34px}
+  .m.flip-l .grid > .txt{order:0}
+  .card{max-width:400px}
+  .end .photo{max-width:320px;margin:0 auto}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div id="bar" aria-hidden="true"></div>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="/"><img src="../favicon.svg" alt="">Tagus AI</a>
+  <a class="home" href="/">tagusai.com →</a>
+</div></header>
+
+<main>
+  <section class="intro" aria-labelledby="t">
+    <div class="wrap">
+      <p class="yr rv" aria-hidden="true">2026</p>
+      <h1 id="t" class="rv" data-w="title"></h1>
+      <p class="rv" data-w="subtitle"></p>
+      <a class="cue rv" href="#m1"><span>↓</span> Scroll, then tap each card to reveal it</a>
+    </div>
+    <div class="river" aria-hidden="true"><div class="track">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0 45 C180 15 540 15 720 45 C900 75 1260 75 1440 45" fill="none" stroke="#FFD60A" stroke-width="3"/><path d="M0 62 C180 32 540 32 720 62 C900 92 1260 92 1440 62" fill="none" stroke="#FFD60A" stroke-opacity=".35" stroke-width="2"/></svg>
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0 45 C180 15 540 15 720 45 C900 75 1260 75 1440 45" fill="none" stroke="#FFD60A" stroke-width="3"/><path d="M0 62 C180 32 540 32 720 62 C900 92 1260 92 1440 62" fill="none" stroke="#FFD60A" stroke-opacity=".35" stroke-width="2"/></svg>
+    </div></div>
+  </section>
+
+  <div id="moments"></div>
+
+  <section class="end" aria-labelledby="endt">
+    <div class="wrap grid">
+      <div class="photo rv"><img src="img/portrait.jpg" alt="Portrait of Manny in glasses and a dark jacket against a black background" loading="lazy"></div>
+      <div class="rv">
+        <h2 id="endt" data-w="closingTitle"></h2>
+        <p data-w="closing"></p>
+        <div class="links" style="color:#fff"><a class="solid" href="/">Visit Tagus AI</a><a href="https://www.linkedin.com/in/manuel-del-castillo-5380a5215" target="_blank" rel="noopener">LinkedIn</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <span>© 2026 Manny Del Castillo · Weston, Florida</span>
+  <span>Photos shared with permission · <a href="/">tagusai.com</a></span>
+</div></footer>
+
+<script>
+/* =====================================================================
+   ✏️  YOUR WORDS GO HERE, MANNY
+   ---------------------------------------------------------------------
+   Change only the text inside the "quotes".
+   Anything that still starts with ✏️ shows a red dashed box on the page,
+   so you can see what is left. Delete the ✏️ when the line is yours.
+   To skip a number, leave stat as "".
+   "teaser" is an optional line on the front of each card (before the tap).
+   ===================================================================== */
+
+const PAGE = {
+  title:        "Me in 2026!",
+  subtitle:     "Best year just yet",
+  closingTitle: "Can't wait to meet 2027",
+  closing:      "Thank you all and Happy New Year!"
+};
+
+const MOMENTS = [
+  { // 1. HVAC MannyBot
+    month:   "May",
+    title:   "I built my own coworker",
+    caption: "My first hackathon: an HVAC bot built with IBM Bob. He never takes lunch breaks.",
+    stat: "", statLabel: "",
+    teaser:  ""   // optional: short line on the front of the card
+  },
+  { // 2. 5K with friends (tap again to see spinning)
+    month:   "March",
+    title:   "5K and good company",
+    caption: "Ran the Fort Lauderdale Corporate Run with the crew and met great people. Then I tried spinning for the first time… and loved it!",
+    stat: "5K", statLabel: "Fort Lauderdale Corporate Run",
+    teaser:  ""
+  },
+  { // 3. Frassi
+    month:   "October",
+    title:   "From the hangar to my first client",
+    caption: "We used to work on airplanes together. Now he's my client. Great friendships take off!",
+    stat: "", statLabel: "",
+    teaser:  ""
+  },
+  { // 4. Halloween
+    month:   "October",
+    title:   "Halloween with the kids",
+    caption: "One of the top two favorite holidays for my amazing kids!",
+    stat: "", statLabel: "",
+    teaser:  ""
+  },
+  { // 5. Parent Path
+    month:   "December",
+    title:   "AI for good, built for families",
+    caption: "Parent Path: a free tool to help parents find therapy for their kids, and it's just the beginning.",
+    stat: "", statLabel: "",
+    teaser:  ""
+  },
+  { // 6. Written Communications
+    month:   "December",
+    title:   "A for effort. Actually, just an A.",
+    caption: "Learned to write like a pro at SNHU. Proud of this one!",
+    stat: "A", statLabel: "Southern New Hampshire University",
+    teaser:  ""
+  },
+  { // 7. Tagus AI
+    month:   "December",
+    title:   "Tagus AI is officially live",
+    caption: "Named after a river in Spain, built in the USA, and ready to help everyone with AI!",
+    stat: "", statLabel: "",
+    teaser:  ""
+  }
+];
+
+/* ===================== end of your words =====================
+   Below this line is the page's code. No need to touch it.     */
+
+const SETUP = [
+  { photos:[["img/mannybot.jpg","AI-generated image of Manny as a robot in an HVAC mechanical room, wearing a jacket that says HVAC BOT","AI-generated"]], shape:"sq" },
+  { photos:[["img/5k.jpg","Manny, Kebson and friends smiling on a downtown street at night in their race shirts and bibs"],["img/spinning.jpg","Manny and his partner smiling and throwing peace signs in a spin class"]] },
+  { photos:[["img/frassi.jpg","Manny with Ayrton Frassi in the Frassi Aviation hangar, under the company banner"]], links:[["https://frassitours.com","Frassi Tours"]] },
+  { photos:[["img/halloween.jpg","Manny laughing next to a skeleton under a pumpkin arch, holding hands with his son Manny Jr"]] },
+  { photos:[["img/parent-path.jpg","Screenshot of the Parent Path app: a directory of pediatric therapy providers in Broward County"]], shape:"wide", links:[["https://youtu.be/KRD73RjBxyo","Watch the demo",1],["https://parent-path.vercel.app","Try Parent Path"]] },
+  { grade:true },
+  { photos:[["img/tagus-site.jpg","Screenshot of the Tagus AI website: black and yellow, with a Spanish restaurant chat demo"]], shape:"wide", links:[["/","Visit tagusai.com",1]] }
+];
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const todo = s => String(s).trim().startsWith("✏️");
+const put = (el, s) => { el.textContent = s; el.classList.toggle("todo", todo(s)); };
+
+document.querySelectorAll("[data-w]").forEach(el => put(el, PAGE[el.dataset.w] || ""));
+document.title = (todo(PAGE.title) ? "Manny's 2026" : PAGE.title) + " | Year in Review";
+
+const host = document.getElementById("moments");
+MOMENTS.forEach((m, i) => {
+  const s = SETUP[i] || {}, n = i + 1, yellow = i % 2 === 1;
+  const sec = document.createElement("section");
+  sec.className = "m" + (yellow ? " y" : "") + (i % 2 === 1 ? " flip-l" : "");
+  sec.id = "m" + n;
+  sec.setAttribute("aria-labelledby", "h" + n);
+  const links = (s.links || []).map(([u, t, solid]) =>
+    `<a class="${solid ? "solid" : ""}" href="${u}"${u.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}>${esc(t)}</a>`).join("");
+  let back;
+  if (s.grade) {
+    back = `<div class="face back gradeface"><div class="A" aria-hidden="true">A</div></div>`;
+  } else {
+    const [src, alt, tag] = s.photos[0];
+    back = `<div class="face back"><img src="${src}" alt="${esc(alt)}" loading="lazy">` +
+      (tag ? `<span class="tag">${esc(tag)}</span>` : "") +
+      (s.photos.length > 1 ? `<span class="more">Tap for more ›</span>` : "") + `</div>`;
+  }
+  sec.innerHTML = `
+    <div class="wrap grid">
+      <div class="txt rv">
+        <div class="num">Moment ${String(n).padStart(2, "0")} / ${String(MOMENTS.length).padStart(2, "0")}</div>
+        <span class="chip"></span>
+        <h2 id="h${n}"></h2>
+        <p class="cap"></p>
+        <div class="stat" ${m.stat ? "" : "hidden"}><span class="big"></span><small></small></div>
+        ${links ? `<div class="links">${links}</div>` : ""}
+      </div>
+      <div class="rv">
+        <button class="card${s.shape ? " " + s.shape : ""}" type="button" aria-pressed="false" aria-label="Reveal moment ${n}">
+          <span class="in">
+            <span class="face front"><span class="n" aria-hidden="true">${String(n).padStart(2,"0")}</span><span class="q">${esc(m.teaser || "")}</span><span class="tap"><span class="dot" aria-hidden="true"></span>Tap to reveal</span></span>
+            ${back}
+          </span>
+        </button>
+      </div>
+    </div>`;
+  put(sec.querySelector(".chip"), m.month);
+  put(sec.querySelector("h2"), m.title);
+  put(sec.querySelector(".cap"), m.caption);
+  if (m.stat) { put(sec.querySelector(".big"), m.stat); put(sec.querySelector(".stat small"), m.statLabel); }
+  host.appendChild(sec);
+
+  const card = sec.querySelector(".card");
+  let k = 0;
+  card.addEventListener("click", () => {
+    if (!card.classList.contains("open")) {
+      card.classList.add("open"); card.setAttribute("aria-pressed", "true");
+      card.setAttribute("aria-label", s.photos && s.photos.length > 1 ? `Show next photo for moment ${n}` : `Hide moment ${n}`);
+      return;
+    }
+    if (s.photos && s.photos.length > 1) {          // cycle extra photos
+      k = (k + 1) % s.photos.length;
+      const img = card.querySelector(".back img");
+      img.style.opacity = 0;
+      setTimeout(() => { img.src = s.photos[k][0]; img.alt = s.photos[k][1]; img.style.opacity = 1; }, 200);
+      return;
+    }
+    card.classList.remove("open"); card.setAttribute("aria-pressed", "false");
+    card.setAttribute("aria-label", `Reveal moment ${n}`);
+  });
+});
+
+/* scroll-in + progress bar */
+const io = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add("on"); io.unobserve(e.target); }
+}), { threshold: .15 }) : null;
+document.querySelectorAll(".rv").forEach(el => io ? io.observe(el) : el.classList.add("on"));
+const bar = document.getElementById("bar");
+const prog = () => { const h = document.documentElement; bar.style.transform = `scaleX(${h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)})`; };
+addEventListener("scroll", prog, { passive: true }); prog();
+</script>
+</body>
+</html>
